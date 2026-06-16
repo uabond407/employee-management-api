@@ -61,7 +61,7 @@ src/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/employee-management-api.git
+git clone https://github.com/uabond407/employee-management-api.git
 cd employee-management-api
 ```
 
